@@ -1,5 +1,5 @@
 ---
-title: "GitleaksもTruffleHogも日本のSaaSキーをほぼ検知できないので、完全オフラインのRust製スキャナー「jpleaks」を作った"
+title: "GitleaksもTruffleHogも国内SaaSキーをほぼ検知できないので、オフラインRust製「jpleaks」を作った"
 emoji: "🔐"
 type: "tech"
 topics: ["security", "gitleaks", "rust", "devsecops", "kintone"]
