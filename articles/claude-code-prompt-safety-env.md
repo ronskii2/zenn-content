@@ -1,5 +1,5 @@
 ---
-title: "Claude Code・CodexでAPIキーをプロンプトに貼らない運用：permissions.deny＋隔離入力（request_sec"
+title: "Claude Code・CodexでAPIキーをプロンプトに貼らない運用：permissions.deny＋隔離入力"
 emoji: "🔐"
 type: "tech"
 topics: ["claudecode", "codex", "security", "mcp", "ai"]
